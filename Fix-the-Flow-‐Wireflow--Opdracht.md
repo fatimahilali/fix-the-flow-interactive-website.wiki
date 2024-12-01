@@ -1,4 +1,25 @@
 
+# Analyseren
+
+User Story:
+
+Als een bezoeker van de Red Pers-website wil ik een contactformulier gebruiken zodat ik eenvoudig vragen kan stellen, opmerkingen kan maken of contact kan opnemen met specifieke onderdelen van de redactie.
+
+
+# Wie is de gebruiker en wat wil de gebruiker bereiken?
+
+**Wie is de gebruiker:**
+De gebruiker is een bezoeker van de Red Pers-journalistenwebsite. Dit kunnen lezers, schrijvers of potentiële samenwerkingspartners zijn.
+
+**Wat wil de gebruiker bereiken:**
+- **Contact opnemen:** De gebruiker wil eenvoudig vragen stellen, opmerkingen maken of een bericht sturen naar de redactie van Red Pers.
+- **Interesse tonen:** De gebruiker wil ontdekken hoe hij/zij kan meedoen met Red Pers, bijvoorbeeld als schrijver.
+- **Gastartikel insturen:** De gebruiker wil snel en gemakkelijk een gastartikel aanbieden.
+- **Specifiek contact zoeken:** De gebruiker wil contact opnemen met een specifiek onderdeel, zoals de hoofdredactie of vertrouwenspersoon.
+
+
+
+
 # Wireflow
 
 
@@ -50,17 +71,6 @@ Wat de interface toont: Groene melding, bijvoorbeeld:
 
 ***
 
-
-# Wie is de gebruiker en wat wil de gebruiker bereiken?
-
-**Wie is de gebruiker:**
-De gebruiker is een bezoeker van de Red Pers-journalistenwebsite. Dit kunnen lezers, schrijvers of potentiële samenwerkingspartners zijn.
-
-**Wat wil de gebruiker bereiken:**
-- **Contact opnemen:** De gebruiker wil eenvoudig vragen stellen, opmerkingen maken of een bericht sturen naar de redactie van Red Pers.
-- **Interesse tonen:** De gebruiker wil ontdekken hoe hij/zij kan meedoen met Red Pers, bijvoorbeeld als schrijver.
-- **Gastartikel insturen:** De gebruiker wil snel en gemakkelijk een gastartikel aanbieden.
-- **Specifiek contact zoeken:** De gebruiker wil contact opnemen met een specifiek onderdeel, zoals de hoofdredactie of vertrouwenspersoon.
 
 
 ***
